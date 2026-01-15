@@ -1,4 +1,4 @@
-# Economic Trend Analyzer (S&P 500 & Macro Indicators)
+# Economic Trend Analyzer (S&P 500)
 
 ## Overview
 This project analyzes economic trends by combining **S&P 500 market data** with key **macroeconomic indicators** to identify patterns, correlations, and potential signals useful for financial analysis and decision-making. The goal is not to predict markets with certainty (markets enjoy humiliating certainty 😐), but to explore data-driven insights using statistical and visualization techniques.
